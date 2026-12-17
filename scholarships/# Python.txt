@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+db.sqlite3
+staticfiles/
+media/
+.vscode/
+.DS_Store
+
+# Personal documents
+swanath_degree.pdf
+swanath_diploma.pdf
+sw anath_degree_extracted.txt
+sw anath_diploma_extracted.txt
+pragati_degree.pdf
+pragati_diploma.pdf
+pragati_degree_extracted.txt

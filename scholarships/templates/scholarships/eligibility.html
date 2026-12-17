@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ScholarMatch | Eligibility Checker</title><style>
+:root{--navy:#172554;--blue:#3457d5;--purple:#7657e8;--ink:#18233d;--muted:#64748b;--line:#e5eaf4;--bg:#f5f7ff;--white:#fff;--green:#15803d;--amber:#a16207;--red:#b91c1c}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.nav{height:auto;min-height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px max(5%,calc((100% - 1180px)/2));gap:18px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:22px;color:var(--navy);letter-spacing:-.5px}.brand span{color:var(--purple)}
+.navlinks{display:flex;gap:22px;flex-wrap:wrap;font-weight:600;font-size:14px}.navlinks a{color:#475569}
+.wrap{max-width:1120px;margin:38px auto;padding:0 22px}
+.hero{background:linear-gradient(120deg,#172554 0%,#334fc2 55%,#7657e8 100%);color:white;border-radius:26px;padding:54px 48px;position:relative;overflow:hidden;box-shadow:0 18px 45px #273c8a24}
+.hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #ffffff30;border-radius:50%;right:-65px;top:-90px;box-shadow:0 0 0 35px #ffffff0c,0 0 0 75px #ffffff08}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.8px;font-weight:800;color:#d7dfff}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.12;max-width:700px;margin:14px 0}.hero p{color:#e4e9ff;max-width:650px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(100deg,var(--blue),var(--purple));color:#fff;padding:12px 20px;border:0;border-radius:12px;font-weight:700;cursor:pointer;box-shadow:0 7px 18px #4357c52b}.btn:hover{color:white;text-decoration:none;filter:brightness(1.06)}
+.btn.light{background:#fff;color:#273a83;box-shadow:none}.btn.secondary{background:#edf1ff;color:#3349a3;box-shadow:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:24px 0}
+.card,.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 25px #1c2c5510}
+.stat{font-size:34px;font-weight:800;color:var(--blue);margin:4px 0}.muted{color:var(--muted)}.section-title{font-size:25px;color:var(--navy);margin:34px 0 8px;letter-spacing:-.5px}
+.pill{display:inline-block;padding:6px 11px;border-radius:999px;background:#eef1ff;color:#4054ad;font-size:12px;font-weight:800}
+.levels{display:flex;gap:10px;flex-wrap:wrap}.level{padding:11px 15px;background:#f0f2ff;border:1px solid #e1e5ff;color:#3b4da1;border-radius:12px;font-weight:700}
+footer{text-align:center;color:#8190a8;padding:28px 16px;margin-top:35px;font-size:13px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}.field label{display:block;font-size:13px;font-weight:700;color:#34415e;margin-bottom:7px}.field input,.field select,.search-input{width:100%;padding:12px 13px;border:1px solid #dbe2ef;border-radius:11px;background:#fff;color:#17233d;font:inherit;outline:none}.field input:focus,.field select:focus,.search-input:focus{border-color:#7184ec;box-shadow:0 0 0 3px #7184ec20}
+.field small{color:#8994a8;font-weight:500}.form-section{margin:26px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line);color:var(--navy);font-size:19px}
+.info,.notice{padding:14px 16px;background:#eef3ff;color:#40518a;border-radius:12px;font-size:14px;margin:14px 0 20px}.error{background:#fff0f0;color:#a51d2d;padding:13px;border-radius:12px;margin:15px 0}
+.result-card h2,.scholarship-card h2{margin:0 0 10px;color:var(--navy);font-size:20px}.status{display:inline-block;padding:6px 11px;border-radius:999px;font-size:12px;font-weight:800;margin:5px 0 12px}.potential{background:#dcfce7;color:#166534}.verification{background:#fef3c7;color:#92400e}.not-eligible{background:#fee2e2;color:#991b1b}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:16px 0}.meta div{background:#f7f8fc;padding:11px 13px;border-radius:10px;font-size:13px}.meta b{display:block;color:#64748b;font-size:11px;text-transform:uppercase;letter-spacing:.5px}.amount{font-weight:800;color:#15803d}.card h3{font-size:15px;color:#334155;margin:17px 0 5px}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:650px){.wrap{margin:22px auto;padding:0 14px}.hero{padding:34px 24px;border-radius:19px}.form-grid{grid-template-columns:1fr}.nav{padding:14px 18px}.navlinks{gap:13px}}
+</style></head><body>
+<nav class="nav"><a class="brand" href="/">Scholar<span>Match</span></a><div class="navlinks"><a href="/">Home</a><a href="/eligibility/">Check Eligibility</a><a href="/scholarships/">Explore Scholarships</a></div></nav>
+
+<main class="wrap"><div class="topline"><div><span class="pill">PERSONALISED SCHOLARSHIP SEARCH</span><h1 style="color:var(--navy);margin:12px 0 4px">Check your eligibility</h1><p class="muted">Tell us a little about yourself to discover relevant opportunities.</p></div><a href="/" class="btn secondary">← Home</a></div>
+<div class="panel">
+{% if error %}<div class="error">{{ error }}</div>{% endif %}
+<div class="info">Fill in the required details. Optional details can help check more specific scholarship conditions. Choose “Not sure” when you do not know an answer.</div>
+<form method="POST">{% csrf_token %}
+<h2 class="form-section">01 · Basic eligibility</h2><div class="form-grid">
+<div class="field"><label>State / Union Territory *</label><input type="text" name="state" placeholder="e.g. Karnataka" value="{{ form_data.state|default:'' }}" required></div>
+<div class="field"><label>Education level *</label><select name="education_level" required><option value="">Select education level</option>{% for level in education_levels %}<option value="{{ level }}" {% if form_data.education_level == level %}selected{% endif %}>{{ level }}</option>{% endfor %}</select></div>
+<div class="field"><label>Category *</label><select name="category" required><option value="">Select category</option>{% for cat in categories %}<option value="{{ cat }}" {% if form_data.category == cat %}selected{% endif %}>{{ cat }}</option>{% endfor %}</select></div>
+<div class="field"><label>Annual family income (₹) *</label><input type="number" name="annual_income" placeholder="e.g. 200000" value="{{ form_data.annual_income|default:'' }}" min="0" required></div>
+<div class="field"><label>10th marks (%) <small>Optional</small></label><input type="number" name="marks_10" placeholder="0–100" value="{{ form_data.marks_10|default:'' }}" min="0" max="100" step="0.01"></div>
+<div class="field"><label>12th marks (%) <small>Optional</small></label><input type="number" name="marks_12" placeholder="0–100" value="{{ form_data.marks_12|default:'' }}" min="0" max="100" step="0.01"></div>
+<div class="field"><label>Graduation marks (%) <small>Optional</small></label><input type="number" name="graduation_marks" placeholder="0–100" value="{{ form_data.graduation_marks|default:'' }}" min="0" max="100" step="0.01"></div>
+<div class="field"><label>CGPA <small>Optional</small></label><input type="number" name="cgpa" placeholder="0–10" value="{{ form_data.cgpa|default:'' }}" min="0" max="10" step="0.01"></div>
+</div>
+<h2 class="form-section">02 · Additional eligibility details</h2><p class="muted">Some schemes have extra requirements related to disability, admission, institution or applicant background.</p><div class="form-grid">
+<div class="field"><label>Do you have a disability?</label><select name="disability_status"><option value="">Select</option><option value="yes" {% if form_data.disability_status == "yes" %}selected{% endif %}>Yes</option><option value="no" {% if form_data.disability_status == "no" %}selected{% endif %}>No</option><option value="unknown" {% if form_data.disability_status == "unknown" %}selected{% endif %}>Not sure</option></select></div>
+<div class="field"><label>Disability percentage <small>Optional</small></label><input type="number" name="disability_percentage" placeholder="0–100" value="{{ form_data.disability_percentage|default:'' }}" min="0" max="100" step="1"></div>
+<div class="field"><label>Current admission year</label><select name="admission_year"><option value="">Select</option><option value="first" {% if form_data.admission_year == "first" %}selected{% endif %}>First Year</option><option value="second_regular" {% if form_data.admission_year == "second_regular" %}selected{% endif %}>Second Year (Regular Admission)</option><option value="second_lateral" {% if form_data.admission_year == "second_lateral" %}selected{% endif %}>Second Year (Lateral Entry)</option><option value="other" {% if form_data.admission_year == "other" %}selected{% endif %}>Other Year</option><option value="unknown" {% if form_data.admission_year == "unknown" %}selected{% endif %}>Not sure</option></select></div>
+<div class="field"><label>Is your institution AICTE-approved?</label><select name="aicte_approved"><option value="">Select</option><option value="yes" {% if form_data.aicte_approved == "yes" %}selected{% endif %}>Yes</option><option value="no" {% if form_data.aicte_approved == "no" %}selected{% endif %}>No</option><option value="unknown" {% if form_data.aicte_approved == "unknown" %}selected{% endif %}>Not sure</option></select></div>
+<div class="field"><label>Gender</label><select name="gender"><option value="">Select</option><option value="female" {% if form_data.gender == "female" %}selected{% endif %}>Female</option><option value="male" {% if form_data.gender == "male" %}selected{% endif %}>Male</option><option value="other" {% if form_data.gender == "other" %}selected{% endif %}>Other</option><option value="prefer_not" {% if form_data.gender == "prefer_not" %}selected{% endif %}>Prefer not to say</option></select></div>
+<div class="field"><label>Special applicant category</label><select name="special_category"><option value="">Select</option><option value="orphan" {% if form_data.special_category == "orphan" %}selected{% endif %}>Orphan</option><option value="armed_forces_ward" {% if form_data.special_category == "armed_forces_ward" %}selected{% endif %}>Ward of Armed Forces Personnel</option><option value="paramilitary_ward" {% if form_data.special_category == "paramilitary_ward" %}selected{% endif %}>Ward of Central Paramilitary Forces Personnel</option><option value="other" {% if form_data.special_category == "other" %}selected{% endif %}>Other</option><option value="unknown" {% if form_data.special_category == "unknown" %}selected{% endif %}>Not sure</option></select></div>
+<div class="field"><label>Parent's occupation</label><select name="parent_occupation"><option value="">Select</option><option value="beedi_worker" {% if form_data.parent_occupation == "beedi_worker" %}selected{% endif %}>Beedi Worker</option><option value="cine_worker" {% if form_data.parent_occupation == "cine_worker" %}selected{% endif %}>Cine Worker</option><option value="other" {% if form_data.parent_occupation == "other" %}selected{% endif %}>Other Occupation</option><option value="unknown" {% if form_data.parent_occupation == "unknown" %}selected{% endif %}>Not sure</option></select></div>
+<div class="field"><label>12th board percentile<small>Optional</small></label><input type="number" name="percentile_12" placeholder="0–100" value="{{ form_data.percentile_12|default:'' }}" min="0" max="100" step="0.01"></div>
+
+<div class="field">
+    <label>Are you receiving another government scholarship?</label>
+    <select name="other_government_scholarship">
+        <option value="">Select</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+        <option value="unknown">Not sure</option>
+    </select>
+</div>
+
+<div class="field">
+    <label>Are you the third or subsequent child receiving this scholarship in your family?</label>
+    <select name="third_sibling">
+        <option value="">Select</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+        <option value="unknown">Not sure</option>
+    </select>
+</div>
+
+</div>
+<button class="btn" type="submit" style="width:100%;margin-top:28px;font-size:16px">Find My Scholarship Matches&nbsp; →</button>
+</form></div></main><footer>ScholarMatch · Your information is used to check scholarship conditions.</footer></body></html>

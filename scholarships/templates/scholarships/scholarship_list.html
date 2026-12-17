@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ScholarMatch | Explore Scholarships</title><style>
+:root{--navy:#172554;--blue:#3457d5;--purple:#7657e8;--ink:#18233d;--muted:#64748b;--line:#e5eaf4;--bg:#f5f7ff;--white:#fff;--green:#15803d;--amber:#a16207;--red:#b91c1c}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.nav{height:auto;min-height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px max(5%,calc((100% - 1180px)/2));gap:18px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:22px;color:var(--navy);letter-spacing:-.5px}.brand span{color:var(--purple)}
+.navlinks{display:flex;gap:22px;flex-wrap:wrap;font-weight:600;font-size:14px}.navlinks a{color:#475569}
+.wrap{max-width:1120px;margin:38px auto;padding:0 22px}
+.hero{background:linear-gradient(120deg,#172554 0%,#334fc2 55%,#7657e8 100%);color:white;border-radius:26px;padding:54px 48px;position:relative;overflow:hidden;box-shadow:0 18px 45px #273c8a24}
+.hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #ffffff30;border-radius:50%;right:-65px;top:-90px;box-shadow:0 0 0 35px #ffffff0c,0 0 0 75px #ffffff08}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.8px;font-weight:800;color:#d7dfff}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.12;max-width:700px;margin:14px 0}.hero p{color:#e4e9ff;max-width:650px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(100deg,var(--blue),var(--purple));color:#fff;padding:12px 20px;border:0;border-radius:12px;font-weight:700;cursor:pointer;box-shadow:0 7px 18px #4357c52b}.btn:hover{color:white;text-decoration:none;filter:brightness(1.06)}
+.btn.light{background:#fff;color:#273a83;box-shadow:none}.btn.secondary{background:#edf1ff;color:#3349a3;box-shadow:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:24px 0}
+.card,.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 8px 25px #1c2c5510}
+.stat{font-size:34px;font-weight:800;color:var(--blue);margin:4px 0}.muted{color:var(--muted)}.section-title{font-size:25px;color:var(--navy);margin:34px 0 8px;letter-spacing:-.5px}
+.pill{display:inline-block;padding:6px 11px;border-radius:999px;background:#eef1ff;color:#4054ad;font-size:12px;font-weight:800}
+.levels{display:flex;gap:10px;flex-wrap:wrap}.level{padding:11px 15px;background:#f0f2ff;border:1px solid #e1e5ff;color:#3b4da1;border-radius:12px;font-weight:700}
+footer{text-align:center;color:#8190a8;padding:28px 16px;margin-top:35px;font-size:13px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}.field label{display:block;font-size:13px;font-weight:700;color:#34415e;margin-bottom:7px}.field input,.field select,.search-input{width:100%;padding:12px 13px;border:1px solid #dbe2ef;border-radius:11px;background:#fff;color:#17233d;font:inherit;outline:none}.field input:focus,.field select:focus,.search-input:focus{border-color:#7184ec;box-shadow:0 0 0 3px #7184ec20}
+.field small{color:#8994a8;font-weight:500}.form-section{margin:26px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line);color:var(--navy);font-size:19px}
+.info,.notice{padding:14px 16px;background:#eef3ff;color:#40518a;border-radius:12px;font-size:14px;margin:14px 0 20px}.error{background:#fff0f0;color:#a51d2d;padding:13px;border-radius:12px;margin:15px 0}
+.result-card h2,.scholarship-card h2{margin:0 0 10px;color:var(--navy);font-size:20px}.status{display:inline-block;padding:6px 11px;border-radius:999px;font-size:12px;font-weight:800;margin:5px 0 12px}.potential{background:#dcfce7;color:#166534}.verification{background:#fef3c7;color:#92400e}.not-eligible{background:#fee2e2;color:#991b1b}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin:16px 0}.meta div{background:#f7f8fc;padding:11px 13px;border-radius:10px;font-size:13px}.meta b{display:block;color:#64748b;font-size:11px;text-transform:uppercase;letter-spacing:.5px}.amount{font-weight:800;color:#15803d}.card h3{font-size:15px;color:#334155;margin:17px 0 5px}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:650px){.wrap{margin:22px auto;padding:0 14px}.hero{padding:34px 24px;border-radius:19px}.form-grid{grid-template-columns:1fr}.nav{padding:14px 18px}.navlinks{gap:13px}}
+</style></head><body>
+<nav class="nav"><a class="brand" href="/">Scholar<span>Match</span></a><div class="navlinks"><a href="/">Home</a><a href="/eligibility/">Check Eligibility</a><a href="/scholarships/">Explore Scholarships</a></div></nav>
+
+<main class="wrap"><div class="topline"><div><span class="pill">SCHOLARSHIP DIRECTORY</span><h1 style="color:var(--navy);margin:10px 0 3px">Explore scholarships</h1><p class="muted">Browse opportunities available in the ScholarMatch dataset.</p></div><a class="btn secondary" href="/">← Home</a></div>
+<div class="panel"><div class="topline"><div><b>Find an opportunity</b><div class="muted" style="font-size:13px">Search by scheme name, provider, state or course.</div></div><span class="pill">{{ scholarships|length }} records</span></div>
+<input id="scholarshipSearch" class="search-input" type="search" placeholder="Start typing a scholarship, provider, state..." style="margin-top:15px"></div>
+<div id="scholarshipCards">
+{% for scholarship in scholarships %}
+<article class="card scholarship-card" data-search="{{ scholarship.name|lower }} {{ scholarship.provider|lower }} {{ scholarship.state|lower }} {{ scholarship.course|lower }} {{ scholarship.scholarship_type|lower }}">
+<div class="topline"><span class="pill">{{ scholarship.scheme_category|default:"Education opportunity" }}</span><span class="muted" style="font-size:12px">{{ scholarship.state|default:"Location not specified" }}</span></div>
+<h2>{{ scholarship.name }}</h2><p class="muted">{{ scholarship.provider|default:"Provider not specified" }}</p>
+<div class="meta"><div><b>Type</b>{{ scholarship.scholarship_type|default:"Not specified" }}</div><div><b>Course</b>{{ scholarship.course|default:"Not specified" }}</div><div><b>Annual income limit</b>{% if scholarship.annual_income_limit %}₹{{ scholarship.annual_income_limit }}{% else %}Not specified{% endif %}</div><div><b>Benefit</b><span class="amount">{{ scholarship.amount|default:"Not specified" }}</span></div></div>
+<p>{{ scholarship.description|default:"Description not available." }}</p>{% if scholarship.official_link %}<a href="{{ scholarship.official_link }}" target="_blank" rel="noopener noreferrer">Official details / Apply ↗</a>{% endif %}
+</article>
+{% empty %}<div class="card">No scholarship records are available.</div>{% endfor %}
+</div><p id="noResults" class="notice" style="display:none">No scholarships match your search. Try another keyword.</p>
+<div style="text-align:center;margin:28px"><a class="btn" href="/eligibility/">Check My Eligibility →</a></div></main>
+<script>
+const searchBox=document.getElementById('scholarshipSearch');
+searchBox.addEventListener('input',function(){const term=this.value.trim().toLowerCase();let visible=0;document.querySelectorAll('.scholarship-card').forEach(card=>{const match=card.dataset.search.includes(term);card.style.display=match?'block':'none';if(match)visible++;});document.getElementById('noResults').style.display=visible?'none':'block';});
+</script><footer>ScholarMatch · Explore educational opportunities across India.</footer></body></html>
